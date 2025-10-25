@@ -1,0 +1,10 @@
+pandas==2.3.3
+requests==2.32.5
+python-dateutil==2.9.0
+
+duckdb==1.4.1
+fastparquet==2024.11.0
+
+beautifulsoup4==4.14.2
+selenium==4.37.0
+webdriver-manager==4.0.2
